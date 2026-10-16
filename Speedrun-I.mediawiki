@@ -24,21 +24,21 @@ il suffit d'un bastion et d'une forteresse relativement proche entre eux, il est
 
 Ensuite après avoir obtenu les materiaux necessaires il faut aller dans la forteresse et tuer des blazes jusqu'a avoir 6-7 blaze rods. 
 
-[[ Image : <img width="250" height="309" alt="image" src="https://github.com/user-attachments/assets/8843269e-4fc9-4d00-b204-c1d0e662c85a" /> ]]
+[[ Forteresse : <img width="250" height="309" alt="image" src="https://github.com/user-attachments/assets/8843269e-4fc9-4d00-b204-c1d0e662c85a" /> ]]
 
 
 Retour dans l'OVERWORLD: 
 
 revenir dans le Overworld pour trouver le Stronghold, ou se situe le portail de l'End, puis il faut combiner les pearls et les blazes rods obtenus afin d'avoir des Ender Eyes qui peuvent ouvrir le portail
 
-[[ Image : <img width="300" height="220" alt="image" src="https://github.com/user-attachments/assets/ff71a8d2-bfea-474f-8a2f-535811bbcbb1" /> ]]
+[[ Salle du portail de l'END : <img width="300" height="220" alt="image" src="https://github.com/user-attachments/assets/ff71a8d2-bfea-474f-8a2f-535811bbcbb1" /> ]]
 
 
 Dans l'END: 
 
 après être entré dans l'End on met deux pièces d'obsidiennes (obtenus lors des echanges avec les Piglins) dans le haut de la fontaine au milieu afin de pouvoir mettre les lits quand le dragon "perches" qui veut dire quand le dragon descend vers la fontaine, les lits sont utilisés pour faire des degats au dragon, une fois le dragon tué, le speedrun est fini quand on entre dans la fontaine
 
-[[ Image : <img width="280" height="279" alt="image" src="https://github.com/user-attachments/assets/1bd8025e-1b51-491e-aa76-ddf3df3d79a9" /> ]]
+[[ Fontaine de l'END : <img width="280" height="279" alt="image" src="https://github.com/user-attachments/assets/1bd8025e-1b51-491e-aa76-ddf3df3d79a9" /> ]]
 
 
 SOURCES: https://metafy.gg/guides/view/ultimate-minecraft-speedrun-guide-cIzfjeTmwOm/chapter-0-prologue-to-the-guide-DDBFxrFKVrF
