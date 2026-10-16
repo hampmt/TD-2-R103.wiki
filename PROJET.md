@@ -33,4 +33,3 @@ Ce projet de Première a permis de mettre en application plusieurs notions clés
 
 1. **Le codage des pages Web :** Distinguer et maîtriser le rôle de la structure (HTML) et de la mise en forme (CSS).
 2. **Le traitement de données en tables :** Manipuler des types construits (listes et dictionnaires) en Python pour extraire des informations utiles d'un fichier de données.
-3. **Le travail collaboratif :** Utiliser la plateforme GitHub pour héberger le projet, partager le code entre les membres du groupe et suivre l'historique des modifications.
