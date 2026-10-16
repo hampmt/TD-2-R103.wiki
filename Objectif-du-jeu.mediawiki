@@ -1,6 +1,6 @@
 == Objectif du jeu ==
 
-Bien que Minecraft soit un jeu de type « [[https://fr.wikipedia.org/wiki/Jeu_sandbox|bac à sable]] » sans fin définie obligatoire, il possède une progression logique et un '''but final''' précis pour les joueurs qui recherchent une conclusion linéaire. 
+Bien que Minecraft soit un jeu de type « [https://fr.wikipedia.org/wiki/Jeu_sandbox bac à sable] » sans fin définie obligatoire, il possède une progression logique et un '''but final''' précis pour les joueurs qui recherchent une conclusion linéaire. 
 
 L'objectif principal du jeu se divise en trois grandes étapes :
 
