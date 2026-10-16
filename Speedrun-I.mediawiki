@@ -27,14 +27,14 @@ Ensuite après avoir obtenu les materiaux necessaires il faut aller dans la fort
 [[ Forteresse : <img width="250" height="309" alt="image" src="https://github.com/user-attachments/assets/8843269e-4fc9-4d00-b204-c1d0e662c85a" /> ]]
 
 
-Retour dans l'OVERWORLD: 
+== Retour dans l'OVERWORLD: == 
 
 revenir dans le Overworld pour trouver le Stronghold, ou se situe le portail de l'End, puis il faut combiner les pearls et les blazes rods obtenus afin d'avoir des Ender Eyes qui peuvent ouvrir le portail
 
 [[ Salle du portail de l'END : <img width="300" height="220" alt="image" src="https://github.com/user-attachments/assets/ff71a8d2-bfea-474f-8a2f-535811bbcbb1" /> ]]
 
 
-Dans l'END: 
+== Dans l'END: ==
 
 après être entré dans l'End on met deux pièces d'obsidiennes (obtenus lors des echanges avec les Piglins) dans le haut de la fontaine au milieu afin de pouvoir mettre les lits quand le dragon "perches" qui veut dire quand le dragon descend vers la fontaine, les lits sont utilisés pour faire des degats au dragon, une fois le dragon tué, le speedrun est fini quand on entre dans la fontaine
 
