@@ -26,3 +26,4 @@ briques de l’End, habitées par des shulkers. Certaines cités peuvent inclure
 <img width="1024" height="894" alt="Cité de l’End" src="https://github.com/user-attachments/assets/bd2de636-5a61-4f22-b990-d872d00e2f79" />
 <br>
 <code> source : https://minecraft.fr/structures/</code>
+/* il y en a beacoup plus mais la c'est juste les principales
