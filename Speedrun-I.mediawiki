@@ -4,7 +4,8 @@ Pour speedrun le jeu il faut souvent "reset" (c'est a dire recréer des mondes) 
 
 == Dans le OVERWORLD: ==
 
-un monde avec un '''village, desert temple, shipwreck, buried treasure ou ruined portal''', il faut une source de lave ,le point commun de ces structures c'est qu'elle contiennent le fer nécessaire pour entrer dans le Nether, 3 ingots de fer pour une pioche en fer (capable de miner les block d'or), 3 autres pour un seau d'eau permettant d'entrer dans le Nether avec une piscine de lave, la dernier ingot est utilisé pour un briquet qui permet d'allumer le portail du Nether
+Un monde avec un '''village, desert temple, shipwreck, buried treasure ou ruined portal''', ainsi qu'une source de lave, le point commun de ces structures est qu'elles contiennent le fer nécessaire pour entrer dans le Nether, 3 lingots de fer pour une pioche en fer (capable de miner les blocs d'or), 3 autres pour un seau permettant de récupérer de l'eau et d'entrer dans le Nether à l'aide d'une piscine de lave, le dernier lingot est utilisé pour fabriquer un briquet qui permet d'allumer le portail du Nether
+
 <p>
 
 [[ Maison d'un village: <img width="110" height="100" alt="image" src="https://github.com/user-attachments/assets/73ae8a65-305d-47cd-89c6-6720eebb15a3" /> ]]
@@ -20,25 +21,25 @@ un monde avec un '''village, desert temple, shipwreck, buried treasure ou ruined
 </p>
 == Dans le NETHER: ==
 
-il suffit d'un bastion et d'une forteresse relativement proche entre eux, il est recommandé d'aller au bastion en premier pour obtenir des potions de resistance aux flammes, ce qui aide pour combattre les blaze, dans le bastion, il faut recuperer l'or accéssible selon le type de bastion et obtenir assez de ender pearls, ficelle de lain (pour fabriquer des lits pour le combat contre le dragon) grace aux trades avec les piglins, 
+Il faut un bastion et une forteresse relativement proches l'un de l'autre, il est recommandé d'aller au bastion en premier pour obtenir des potions de résistance au feu, ce qui facilite les combats contre les blazes, dans le bastion, il faut récupérer l'or accessible selon le type de bastion afin d'obtenir suffisamment d'ender pearls et de ficelle de laine (pour fabriquer des lits pour le combat contre le dragon) grâce aux échanges avec les piglins,
 
 [[ Bastion : <img width="300" height="370" alt="image" src="https://github.com/user-attachments/assets/09fedd4f-6ec1-41ba-a05b-14b9b28682cf" /> ]]
 
-Ensuite après avoir obtenu les materiaux necessaires il faut aller dans la forteresse et tuer des blazes jusqu'a avoir 6-7 blaze rods. 
+Ensuite, après avoir obtenu les matériaux nécessaires, il faut aller dans la forteresse et tuer des blazes jusqu'à obtenir 6 à 7 blaze rods.
 
 [[ Forteresse : <img width="250" height="309" alt="image" src="https://github.com/user-attachments/assets/8843269e-4fc9-4d00-b204-c1d0e662c85a" /> ]]
 
 
 == Retour dans l'OVERWORLD: == 
 
-revenir dans le Overworld pour trouver le Stronghold, ou se situe le portail de l'End, puis il faut combiner les pearls et les blazes rods obtenus afin d'avoir des Ender Eyes qui peuvent ouvrir le portail
+Revenir dans l'Overworld pour trouver le Stronghold, où se situe le portail de l'End, puis combiner les pearls et les blaze rods obtenus afin de fabriquer des Ender Eyes qui permettent d'activer le portail
 
 [[ Salle du portail de l'END : <img width="300" height="220" alt="image" src="https://github.com/user-attachments/assets/ff71a8d2-bfea-474f-8a2f-535811bbcbb1" /> ]]
 
 
 == Dans l'END: ==
 
-après être entré dans l'End on met deux pièces d'obsidiennes (obtenus lors des echanges avec les Piglins) dans le haut de la fontaine au milieu afin de pouvoir mettre les lits quand le dragon "perches" qui veut dire quand le dragon descend vers la fontaine, les lits sont utilisés pour faire des degats au dragon, une fois le dragon tué, le speedrun est fini quand on entre dans la fontaine
+Après être entré dans l'End, il faut placer deux blocs d'obsidienne (obtenus lors des échanges avec les piglins) en haut de la fontaine au milieu afin de pouvoir y placer les lits lorsque le dragon « perches », c'est-à-dire lorsqu'il descend vers la fontaine, les lits sont utilisés pour infliger des dégâts au dragon, une fois le dragon tué, le speedrun est terminé lorsqu'on entre dans la fontaine
 
 [[ Fontaine de l'END : <img width="280" height="279" alt="image" src="https://github.com/user-attachments/assets/1bd8025e-1b51-491e-aa76-ddf3df3d79a9" /> ]]
 
