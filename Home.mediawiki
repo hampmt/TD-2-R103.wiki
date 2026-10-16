@@ -4,6 +4,8 @@ Bienvenue sur le wiki du TD-2 de la R1.03
 Nous allons vous présenter le jeu minecraft et son univers. 
 
 Le jeu vidéo minecraft est un jeu publié en 2011 de type aventure « bac à sable » cubique développé par le Suédois Markus Persson, alias Notch, puis par la société Mojang Studios. Pour supporté le jeu sur tous les ordinateurs Mojang a utilisé le [https://fr.wikipedia.org/wiki/Java_(technique) Java] qui est un langage de programmation 
+
+
 [[
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/d59c4f65-58fb-4e7d-8479-b3f709b2ed5c" />]]
 
@@ -11,9 +13,9 @@ Le jeu vidéo minecraft est un jeu publié en 2011 de type aventure « bac à sa
 
 SOMMAIRE : 
 
-* 1. [[Page 2|Objectif du jeu]]
-* 2. Les différents mondes / biomes
-* 3. 
-* 4.
-* 5.
-* 6.
+* 1. [[Liste des structures de Minecraft]]
+* 2. [[]]
+* 3. [[Objectif du jeu]]
+* 4. [[Les différents mondes/biomes]]
+* 5. [[ ]]
+* 6. [[]]
