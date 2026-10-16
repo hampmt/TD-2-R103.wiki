@@ -9,9 +9,11 @@ Le jeu vidéo minecraft est un jeu publié en 2011 de type aventure « bac à sa
 
 
 
-SOMMAIRE : 1. 
-2.
-3.
-4.
-5.
-6.
+SOMMAIRE : 
+
+* 1. Objectif du jeu [[w:page 1]]
+* 2. Les différents mondes / biomes
+* 3. 
+* 4.
+* 5.
+* 6.
