@@ -1,6 +1,6 @@
 == Structures principales ==
 * Fort - Généré dans l’ensemble des biomes du monde normal – Structure en pierre taillée composée de nombreuses salles, dont une contenant un portail de l’End inactif. Générée en quantité limitée par monde.
-<img width="1200" height="926" alt="<Fort>" src="https://github.com/user-attachments/assets/b2b8ebc9-065c-4ec7-aba3-1db60ef7891e" />
+<img width="1200" height="926" alt="image" src="https://github.com/user-attachments/assets/13a8943d-bc43-4f55-a11a-e4adc8951955" />
 * Village - Généré dans les plaines, prairies, déserts, savanes, taïgas et leurs variantes enneigées – Ensemble d’habitations et de lieux de 
 travail peuplés de villageois aux professions variées, protégés par un ou deux golems de fer.
-<img width="600" alt="<Village>" src="https://minecraft.fr/wp-content/uploads/2025/05/maison-de-village-minecraft.webp" />
+<img width="668" height="576" alt="image" src="https://github.com/user-attachments/assets/61e373c8-321d-456f-84b6-454e20b1cd96" />
