@@ -14,10 +14,11 @@ Dans un univers entièrement composé de blocs en trois dimensions, le jeu offre
 ''' SOMMAIRE : '''
 
 * 1. [[Les différents mondes et biomes]]
-* 2. [[Liste des structures principales de Minecraft]]
-* 3. [[Objectif du jeu]]
-* 4. [[Speedrun I]]
-* 5. [[Speedrun II]]
+* 2. [[Les mods de Minecraft]]
+* 3. [[Liste des structures principales de Minecraft]]
+* 4. [[Objectif du jeu]]
+* 5. [[Speedrun I]]
+* 6. [[Speedrun II]]
 
 '''BONUS'''
 
