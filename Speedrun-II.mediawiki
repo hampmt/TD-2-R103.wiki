@@ -16,4 +16,4 @@ Une nouvelle update dans MCSR dit que tout les strongholds sont les memes, ce qu
 
 Il existe un système de classement de points "elos" , allant de "'''Coal'''" -> Charbon a '''Netherite'''
 
-[[<img width="350" height="197" alt="image" src="https://github.com/user-attachments/assets/cd497658-d124-4fe6-9e85-56d12198c0a7" />]]
+[[<img width="700" height="394" alt="image" src="https://github.com/user-attachments/assets/cd497658-d124-4fe6-9e85-56d12198c0a7" />]]
