@@ -1,8 +1,8 @@
-== Guide simplifié pour le Speedrun dans Minecraft==
+== <h1>Guide simplifié pour le Speedrun dans Minecraft </h1>==
 
 Pour speedrun le jeu il faut souvent "reset" (c'est a dire recréer des mondes) les mondes jusqu'a obtenir un qui te convient,
 
-== <h1>Dans le OVERWORLD:</h1> ==
+== Dans le OVERWORLD: ==
 
 un monde avec un village, desert temple, shipwreck, buried treasure ou ruined portal, il faut une source de lave ,le point commun de ces structures c'est qu'elle contiennent le fer nécessaire pour entrer dans le Nether, 3 ingots de fer pour une pioche en fer (capable de miner les block d'or), 3 autres pour un seau d'eau permettant d'entrer dans le Nether avec une piscine de lave, la dernier ingot est utilisé pour un briquet qui permet d'allumer le portail du Nether
 <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/73ae8a65-305d-47cd-89c6-6720eebb15a3" />
