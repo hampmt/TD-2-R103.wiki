@@ -1,1 +1,29 @@
-666
+== Objectif du jeu ==
+
+Bien que Minecraft soit un jeu de type « [[jeu vidéo de type bac à sable|bac à sable]] » sans fin définie obligatoire, il possède une progression logique et un '''but final''' précis pour les joueurs qui recherchent une conclusion linéaire. 
+
+L'objectif principal du jeu se divise en trois grandes étapes :
+
+=== 1. La survie et l'exploration ===
+Au départ, le joueur est parachuté dans un monde généré de manière [[procédurale]]. L'objectif immédiat est de récolter des ressources de base (bois, pierre, nourriture) pour fabriquer des outils et construire un abri afin de survivre à la nuit contre les créatures hostiles (appelées ''mobs'') comme les '''Zombies''' ou les '''Creepers'''.
+* [[Fichier:Minecraft Survival Mode.png|thumb|left|250px|Le joueur doit gérer sa barre de vie et de nourriture en mode Survie.]]
+* <u>Règle d'or :</u> Ne jamais creuser directement sous ses pieds pour éviter de tomber dans la lave !
+
+<div style="clear: both;"></div>
+
+=== 2. La conquête des dimensions ===
+Une fois équipé d'une armure en diamant ou en [[Néthérite (Minecraft)|Néthérite]], le joueur doit s'aventurer hors du monde ordinaire (le ''Overworld'') :
+# '''Le Nether :''' Une dimension infernale remplie de lave et de monstres dangereux. Le joueur doit y récupérer des bâtons de Blaze.
+# '''Les Forteresses :''' Trouver des structures cachées dans le monde réel en utilisant des yeux d'Ender.
+
+=== 3. L'affrontement final ===
+Le but ultime du jeu est d'activer un portail pour atteindre la dimension de '''l'Ender''' (''La Fin''). 
+* [[Fichier:Ender Dragon Minecraft.png|thumb|right|250px|Le combat final épique contre l'Ender Dragon dans sa dimension d'origine.]]
+* Le joueur doit y affronter et vaincre le '''[[Ender Dragon]]''', le boss final du jeu.
+* Une fois le dragon vaincu, le générique de fin (connu sous le nom de ''Poème de l'Ender'') s'affiche, marquant la '''victoire officielle''' du joueur.
+
+Après cela, le joueur réapparaît dans son monde et peut continuer à jouer et construire indéfiniment.
+
+=== Liens utiles ===
+* Pour en savoir plus sur l'histoire du développement, consultez l'article principal [https://wikipedia.org Wikipédia - Minecraft].
+* Retrouvez tous les guides de fabrication complets sur le [https://minecraft.wiki Official Minecraft Wiki].
