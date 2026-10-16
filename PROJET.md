@@ -32,7 +32,9 @@ Ce projet met en pratique la partie "Prototypage d'applications et programmation
 Ce projet de Première a permis de mettre en application plusieurs notions clés du cours :
 
 1. **Le codage des pages Web :** Distinguer et maîtriser le rôle de la structure (HTML) et de la mise en forme (CSS).
-2. **Le traitement de données en tables :** Manipuler des types construits (listes et dictionnaires) en Python pour extraire des informations utiles d'un fichier de données.
+2. **Le traitement de données en tables :** Manipuler des types construits (listes et dictionnaires) en Python pour extraire des informations utiles d'un fichier de données. 
+
+[https://www.lameteoagricole.net/ NSA]
 
 
 <img width="1408" height="358" alt="image" src="https://github.com/user-attachments/assets/eabd53e1-796f-4107-80d7-a024ff267cdc" />
