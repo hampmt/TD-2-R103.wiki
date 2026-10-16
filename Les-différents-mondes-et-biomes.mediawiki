@@ -18,9 +18,9 @@ Pour vous aider à planifier votre exploration, vos récoltes de matériaux ou l
 |-
 | Plaines || [[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/0824dbee-7a95-463d-9e1f-d10d263d91b8" />]]
 |-
-| Example || Example 
+| Forêt || [[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/54d52ec8-abbd-4771-8c8e-cdcbb88072b6" />]]
 |-
-| Example || Example
+| Désert || [[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/96a547ea-7f8e-453f-9422-b9a9535f4b2b" />]]
 |-
 | Example || Example 
 |-
