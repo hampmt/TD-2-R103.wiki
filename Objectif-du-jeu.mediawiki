@@ -18,7 +18,7 @@ Une fois équipé d'une armure en diamant ou en netherite, le joueur doit s'aven
 === 3. L'affrontement final ===
 Le but ultime du jeu est d'activer un portail pour atteindre la dimension de '''l'Ender''' (''La Fin''). 
 * Le combat final épique contre l'Ender Dragon dans sa dimension d'origine.
-* Le joueur doit y affronter et vaincre le '''[[Ender Dragon]]''', le boss final du jeu.
+* Le joueur doit y affronter et vaincre le '''Ender Dragon''', le boss final du jeu.
 * Une fois le dragon vaincu, le générique de fin (connu sous le nom de ''Poème de l'Ender'') s'affiche, marquant la '''victoire officielle''' du joueur.
 
 <img height="300" align="center" src="https://github.com/user-attachments/assets/b939db06-1974-4064-b0df-5592fae1d928" />
