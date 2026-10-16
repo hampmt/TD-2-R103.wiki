@@ -31,7 +31,7 @@ Pour vous aider à planifier votre exploration, vos récoltes de matériaux ou l
 |-
 | Iles champignons || [[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/e39b82f7-c5a8-4ddd-95fd-c4970a7b0322" />]]
 |-
-| Savane || [[img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/4a497846-352b-478d-8ee3-6263eca0d10e" />]]
+| Savane || [[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/4a497846-352b-478d-8ee3-6263eca0d10e" />]]
 |-
 | Taïga || [[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/8709991b-7565-42db-b8f2-8fe856f49295" /> ]]
 |-
