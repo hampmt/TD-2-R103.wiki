@@ -12,3 +12,6 @@
 <img width="475" height="599" alt="image" src="https://github.com/user-attachments/assets/14731d6a-8a45-4366-91cc-a16a48efb737" />
 * Vestiges de bastion - Générés dans les terres désolées, forêts carmin, forêts biscornues et vallées des âmes – Structure massive en roche noire contenant des Piglins, des hoglins et des coffres au contenu variable.
 <img width="1200" height="1378" alt="image" src="https://github.com/user-attachments/assets/d853a195-2651-4192-9781-90b6203fab56" />
+== Structures dans l’End ==
+* Cité de l’End - Générée dans les terres moyennes ou les hautes terres de l’End – Ensemble de tours interconnectées en blocs de purpur et briques de l’End, habitées par des shulkers. Certaines cités peuvent inclure un navire de l’End contenant des élytres.
+<img width="600" alt="<Cité de l’End>" src="https://minecraft.fr/wp-content/uploads/2025/05/cite-de-l-end-minecraft.webp" />
