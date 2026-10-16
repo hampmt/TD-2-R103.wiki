@@ -2,7 +2,7 @@
 
 == MCSR RANKED ==
 
-[[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/b4fff4d5-3a98-4cfa-98d0-434d44d0429b" />]]
+[[<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/b4fff4d5-3a98-4cfa-98d0-434d44d0429b" />]]
 
 MCSR RANKED est une version de speedrun minecraft ou les "seeds" (les codes pour chaque monde minecraft, il en existe beaucoup !) sont filtrés pour avoir des mondes optimaux pour le speedrun, le format de cette version est un 1v1 competitif qui existe aussi surtout en classé (ranked en français)
 
