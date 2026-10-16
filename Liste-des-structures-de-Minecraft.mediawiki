@@ -1,4 +1,4 @@
-== <span style="color: green;">Structures principales</span> ==
+== Structures principales ==
 
 * Fort - Généré dans l’ensemble des biomes du monde normal – Structure en pierre taillée composée de nombreuses salles, dont une contenant un portail de l’End inactif. Générée en quantité limitée par monde.
 <img width="1200" height="926" alt="Fort" src="https://github.com/user-attachments/assets/13a8943d-bc43-4f55-a11a-e4adc8951955" />
@@ -15,14 +15,15 @@
 
 == <span style="color: red;">Structures du Nether</span> ==
 
-# Forteresse du Nether - Générée dans tous les biomes du Nether – Château en briques du Nether abritant des couloirs sinueux et des remparts. On y trouve des verrues du Nether, ainsi que des coffres. Les wither squelettes et les blazes apparaissent uniquement ici.
+* Forteresse du Nether - Générée dans tous les biomes du Nether – Château en briques du Nether abritant des couloirs sinueux et des remparts. On y trouve des verrues du Nether, ainsi que des coffres. Les wither squelettes et les blazes apparaissent uniquement ici.
 <img width="475" height="599" alt="Forteresse du Nether" src="https://github.com/user-attachments/assets/14731d6a-8a45-4366-91cc-a16a48efb737" />
-# Vestiges de bastion - Générés dans les terres désolées, forêts carmin, forêts biscornues et vallées des âmes – Structure massive en roche noire contenant des Piglins, des hoglins et des coffres au contenu variable.
+
+* Vestiges de bastion - Générés dans les terres désolées, forêts carmin, forêts biscornues et vallées des âmes – Structure massive en roche noire contenant des Piglins, des hoglins et des coffres au contenu variable.
 <img width="1200" height="1378" alt="Vestiges de bastion" src="https://github.com/user-attachments/assets/d853a195-2651-4192-9781-90b6203fab56" />
 
-== <span style="color: red;">Structures dans l’End</span> ==
+== Structures dans l’End ==
 
-# Cité de l’End - Générée dans les terres moyennes ou les hautes terres de l’End – Ensemble de tours interconnectées en blocs de purpur et 
+* Cité de l’End - Générée dans les terres moyennes ou les hautes terres de l’End – Ensemble de tours interconnectées en blocs de purpur et 
 briques de l’End, habitées par des shulkers. Certaines cités peuvent inclure un navire de l’End contenant des élytres.
 <img width="1024" height="894" alt="Cité de l’End" src="https://github.com/user-attachments/assets/bd2de636-5a61-4f22-b990-d872d00e2f79" />
 <br>
