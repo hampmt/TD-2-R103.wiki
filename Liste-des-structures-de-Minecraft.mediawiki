@@ -7,3 +7,9 @@
 <img width="1647" height="999" alt="image" src="https://github.com/user-attachments/assets/1a70ed91-999b-4855-a5d1-e106fc0cbe74" />
 * Temple de la jungle - Généré dans la jungle et la jungle de bambous – Structure de pierres recouverte de mousse, contenant deux coffres piégés, dont l’un caché derrière une énigme à leviers.<s> (mais tout le monde casse juste les blocs au lieu de résoudre l'énigme) </s>
 <img width="985" height="900" alt="image" src="https://github.com/user-attachments/assets/0f75cc5b-ccf4-4c71-9aff-bcf2fa5dc7ff" />
+== Le Nether ==
+* Forteresse du Nether - Générée dans tous les biomes du Nether – Château en briques du Nether abritant des couloirs sinueux et des remparts. On y trouve des verrues du Nether, ainsi que des coffres. Les wither squelettes et les blazes apparaissent uniquement ici.
+<img width="600" 
+alt="<Forteresse du Nether>" src="https://minecraft.fr/wp-content/uploads/2025/05/forteresse-du-nether-minecraft.webp" />
+* Vestiges de bastion - Générés dans les terres désolées, forêts carmin, forêts biscornues et vallées des âmes – Structure massive en roche noire contenant des Piglins, des hoglins et des coffres au contenu variable.
+<img width="600" alt="<Vestiges de bastion>" src="https://minecraft.fr/wp-content/uploads/2025/05/vestiges-de-bastion-minecraft-1200x1378.webp" />
