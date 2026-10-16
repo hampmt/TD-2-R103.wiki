@@ -26,21 +26,17 @@ Pour fonctionner, la plupart des mods ont besoin d’un chargeur (''modloader'')
 
 == Mods principaux ==
 * Create - 1.14.4 → 1.21.1 – L’un des mods les plus populaires du site, centré sur les mécanismes, les machines et l’automatisation.
-<img width="440" alt="<Create>" src="https://minecraft.fr/wp-content/uploads/2021/12/create-mod-minecraft-440x264.jpg" />
+<img width="308" height="164" alt="image" src="https://github.com/user-attachments/assets/91fc341b-4779-4851-9a48-e6581b65730b" />
 * Cobblemon - 1.21.1 – Mod Pokémon : ajoute les Pokémon à Minecraft.
-<img width="440" alt="<Cobblemon>" src="https://minecraft.fr/wp-content/uploads/2025/02/cobblemon-mod-pokemon-minecraft-440x264.jpg" />
+<img width="308" height="164" alt="image" src="https://github.com/user-attachments/assets/843c130a-b161-4af8-a7c6-7bde48e40925" />
 * MineColonies - 1.10.2 → 1.21.1 – Permet de créer et de gérer sa propre ville.
-<img width="440" alt="<MineColonies>" src="https://minecraft.fr/wp-content/uploads/2024/10/minecolonies-mod-minecraft-440x264.jpg" />
+<img width="308" height="164" alt="image" src="https://github.com/user-attachments/assets/db024640-7574-4ff2-b975-d3ba1d7f6992" />
 * From The Fog - 1.19.4 → 26.3 – Mod d’horreur sur les traces de Herobrine.
-<img width="440" alt="<From The Fog>" src="https://minecraft.fr/wp-content/uploads/2024/06/from-the-fog-mod-minecraft-440x264.jpg" />
+<img width="308" height="164" alt="image" src="https://github.com/user-attachments/assets/55b54273-ebbc-41b9-b32e-c307eaf7a6b8" />
 * Dungeons and Taverns - 1.19.4 → 26.3 – Mod/datapack qui ajoute des structures naturelles au monde.
-<img width="440" alt="<Dungeons and Taverns>" src="https://minecraft.fr/wp-content/uploads/2024/05/dungeons-and-taverns-mod-datapack-minecraft-440x264.jpg" />
+<img width="308" height="164" alt="image" src="https://github.com/user-attachments/assets/ea87c586-b211-4eb9-9477-0bb0be8c2768" />
 * Distant Horizons - 1.16.5 → 26.3 – Mod visuel qui améliore l’affichage des terrains lointains.
-<img width="440" alt="<Distant Horizons>" src="https://minecraft.fr/wp-content/uploads/2023/08/distant-horizons-mod-minecraft-440x264.jpg" />
-* Simple Voice Chat - 1.15.2 → 1.21.11 / 26.3 – Ajoute le chat vocal en jeu.
-<img width="440" alt="<Simple Voice Chat>" src="https://minecraft.fr/wp-content/uploads/2022/01/simple-voice-chat-mod-minecraft-440x264.jpg" />
-* World Edit - 1.7.10 → 26.3 – Outil d’édition rapide du monde, très utilisé pour la construction.
-<img width="440" alt="<World Edit>" src="https://minecraft.fr/wp-content/uploads/2011/09/world-edit-440x264.jpg" />
+<img width="308" height="164" alt="image" src="https://github.com/user-attachments/assets/0898d220-3a7f-4ca5-b95e-b11b8b87f0c5" />
 
 == Types de mods ==
 * Génération de mondes
