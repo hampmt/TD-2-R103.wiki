@@ -23,4 +23,7 @@ Il existe un système de classement de points "elos" , allant de "'''Coal'''" ->
 Les joueurs qui se trouvent dans le ''' top 150''' du classement Elo sont soumis à un risque de désintégration de leur Elo. Ils disposent d'un délai de désintégration de 7,5 jours au départ. Chaque match joué ajoute 24 heures à ce délai, lorsque le délai atteint 0, le joueur perd 5 Elo par jour jusqu'à ce qu'il joue un nouveau match. (Etant personellement Top 9000 dans le monde j'avoue que cette règle ne me concerne pas ... pour l'instant)
 
 '''SOURCES'''
+<br />
 https://wiki.mcsrranked.com/gameplay/elo_and_ranks
+<br />
+https://wiki.mcsrranked.com/gameplay/rng
