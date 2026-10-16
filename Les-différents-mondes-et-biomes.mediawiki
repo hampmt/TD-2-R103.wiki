@@ -40,16 +40,10 @@ Pour vous aider à planifier votre exploration, vos récoltes de matériaux ou l
 | Le Nether || [[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/68dde054-cd73-411e-9b15-1e563354d23a" />]]
 |-
 | l'End || [[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/d4d40a3c-9047-4197-8813-df4269a49df6" />]] 
-
-
-
-
-
-
-
-
-
-
-
-
 |}
+
+<br/>
+
+'''SOURCES'''
+
+* lien image biomes minecraft -> [https://minecraft.fr/biomes-minecraft/]
