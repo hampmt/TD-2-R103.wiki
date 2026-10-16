@@ -1,1 +1,10 @@
-222
+=== L'Environnement et les Biomes ===
+
+Le monde de '''Minecraft''' est généré de manière infinie et [wikipedia.org procédurale]. Pour rendre l'exploration réaliste et diversifiée, l'univers est découpé en plusieurs zones géographiques appelées '''biomes'''.
+Chaque biome possède ses propres caractéristiques écologiques et climatiques :
+
+* '''Un climat unique :''' Il détermine la température de la zone, mais aussi la météo (la pluie se transforme en neige dans les zones froides et s'arrête complètement dans les déserts).
+* '''Une faune et une flore spécifiques :''' Les couleurs de la végétation (herbe, feuilles) s'adaptent automatiquement au climat. De plus, certaines créatures (comme les ocelots dans la jungle ou les ours polaires dans les zones enneigées) n'apparaissent que dans leur environnement d'origine.
+* '''Des structures générées :''' Les villages, les temples antiques ou les pyramides dépendent directement du terrain pour s'implanter.
+
+Pour vous aider à planifier votre exploration, vos récoltes de matériaux ou la construction de vos bases, voici le répertoire des écosystèmes majeurs que vous rencontrerez au cours de votre aventure.
