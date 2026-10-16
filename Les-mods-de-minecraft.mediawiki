@@ -1,5 +1,5 @@
 == Qu’est-ce qu’un mod Minecraft ? ==
-Un '''mod''' (abréviation de ''modification'') est une extension créée par la communauté qui modifie le jeu de base. Les mods sont devenus une composante quasi indissociable de Minecraft : ils permettent d’ajouter du contenu (mobs, objets, dimensions), de modifier le gameplay, d’améliorer l’expérience de jeu ou d’intégrer de nouvelles mécaniques.<ref name="mcfr">Source : [https://minecraft.fr/categorie/mods/ Mods Minecraft], Minecraft.fr.</ref>
+Un '''mod''' (abréviation de ''modification'') est une extension créée par la communauté qui modifie le jeu de base. Les mods sont devenus une composante quasi indissociable de Minecraft : ils permettent d’ajouter du contenu (mobs, objets, dimensions), de modifier le gameplay, d’améliorer l’expérience de jeu ou d’intégrer de nouvelles mécaniques.
 
 <blockquote>Un jeu sans mod est appelé « Minecraft Vanilla ». Installer des mods n’est jamais obligatoire.</blockquote>
 
