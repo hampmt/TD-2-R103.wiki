@@ -1,3 +1,5 @@
+== Guide simplifié pour le Speedrun dans Minecraft==
+
 Pour speedrun le jeu il faut souvent "reset" (c'est a dire recréer des mondes) les mondes jusqu'a obtenir un qui te convient,
 
 Dans le OVERWORLD: 
