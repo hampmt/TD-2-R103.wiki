@@ -1,13 +1,10 @@
 == Structures principales ==
 # Fort - Généré dans l’ensemble des biomes du monde normal – Structure en pierre taillée composée de nombreuses salles, dont une contenant un portail de l’End inactif. Générée en quantité limitée par monde.
 <img width="1200" height="926" alt="Fort" src="https://github.com/user-attachments/assets/13a8943d-bc43-4f55-a11a-e4adc8951955" />
-
 # Village - Généré dans les plaines, prairies, déserts, savanes, taïgas et leurs variantes enneigées – Ensemble d’habitations et de lieux de travail peuplés de villageois aux professions variées, protégés par un ou deux golems de fer. (
 <img width="668" height="576" alt="Village" src="https://github.com/user-attachments/assets/61e373c8-321d-456f-84b6-454e20b1cd96" />
-
 # Pyramide du désert - Générée dans les biomes désertiques – Grand bâtiment en grès contenant quatre coffres dissimulés dans une salle piégée sous le sol, avec de la TNT activée par une plaque de pression.
 <img width="1647" height="999" alt="Pyramide du désert" src="https://github.com/user-attachments/assets/1a70ed91-999b-4855-a5d1-e106fc0cbe74" />
-
 # Temple de la jungle - Généré dans la jungle et la jungle de bambous – Structure de pierres recouverte de mousse, contenant deux coffres piégés, dont l’un caché derrière une énigme à leviers.<s> (mais tout le monde casse juste les blocs au lieu de résoudre l'énigme) </s>
 <img width="985" height="900" alt="Temple de la jungle" src="https://github.com/user-attachments/assets/0f75cc5b-ccf4-4c71-9aff-bcf2fa5dc7ff" />
 
@@ -15,7 +12,6 @@
 
 # Forteresse du Nether - Générée dans tous les biomes du Nether – Château en briques du Nether abritant des couloirs sinueux et des remparts. On y trouve des verrues du Nether, ainsi que des coffres. Les wither squelettes et les blazes apparaissent uniquement ici.
 <img width="475" height="599" alt="Forteresse du Nether" src="https://github.com/user-attachments/assets/14731d6a-8a45-4366-91cc-a16a48efb737" />
-
 # Vestiges de bastion - Générés dans les terres désolées, forêts carmin, forêts biscornues et vallées des âmes – Structure massive en roche noire contenant des Piglins, des hoglins et des coffres au contenu variable.
 <img width="1200" height="1378" alt="Vestiges de bastion" src="https://github.com/user-attachments/assets/d853a195-2651-4192-9781-90b6203fab56" />
 
