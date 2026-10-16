@@ -1,18 +1,19 @@
 ==<h1>La version Compétitive du Speedrun Minecraft </h1>==
 
-==MCSR RANKED==
+== MCSR RANKED ==
 
-<img width="384" height="192" alt="image" src="https://github.com/user-attachments/assets/b4fff4d5-3a98-4cfa-98d0-434d44d0429b" />
-
+[[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/b4fff4d5-3a98-4cfa-98d0-434d44d0429b" />]]
 
 MCSR RANKED est une version de speedrun minecraft ou les "seeds" (les codes pour chaque monde minecraft, il en existe beaucoup !) sont filtrés pour avoir des mondes optimaux pour le speedrun, le format de cette version est un 1v1 competitif qui existe aussi surtout en classé (ranked en français)
 
 == La Standardisation de MCSR RANKED ==
 
-Quand par exemple deux joueurs se font face, toute notion de chance est réduite a zero c'est a dire le drop rate des mobs comme les blazes, ce qui donne un avantage considérable 
+Quand par exemple deux joueurs se font face, toute notion de difference de chance (RNG) est réduite a zero c'est a dire le drop rate des mobs comme les blazes est le meme pour les deux joueurs afin d'eviter de donner un avantage considérable et injuste au joueur plus chanceux
+
+Une nouvelle update dans MCSR dit que tout les strongholds sont les memes, ce qui donne la meme chance aux deux joeurs de trouver la salle du portail plus rapidement
 
 == Classement de points ==
 
 Il existe un système de classement de points "elos" , allant de "'''Coal'''" -> Charbon a '''Netherite'''
 
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/cd497658-d124-4fe6-9e85-56d12198c0a7" />
+[[<img width="350" height="197" alt="image" src="https://github.com/user-attachments/assets/cd497658-d124-4fe6-9e85-56d12198c0a7" />]]
