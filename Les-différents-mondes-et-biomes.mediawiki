@@ -11,8 +11,9 @@ Chaque biome possède ses propres caractéristiques écologiques et climatiques 
 Pour vous aider à planifier votre exploration, vos récoltes de matériaux ou la construction de vos bases, voici le répertoire des écosystèmes majeurs que vous rencontrerez au cours de votre aventure.
 
 
+
 {| class="wikitable" style="margin:auto"
-|+ Biomes
+|+ ''Biomes''
 |-
 ! Noms !! image
 |-
@@ -22,17 +23,23 @@ Pour vous aider à planifier votre exploration, vos récoltes de matériaux ou l
 |-
 | Désert || [[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/96a547ea-7f8e-453f-9422-b9a9535f4b2b" />]]
 |-
-| Example || Example 
+| Jungle || [[<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/a76bbe1f-f56d-493f-af7a-b4795b12e4c0" />]]
 |-
-| Example || Example 
+| Montagnes || [[<img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/69e86df9-e6d2-4117-9872-0089d0d7c0ee" />]] 
 |-
-| Example || Example
+| Marais || [[<img width="1024" height="595" alt="image" src="https://github.com/user-attachments/assets/33d50dca-fff6-4773-89e9-2c34b7a9679a" />]]
 |-
-| Example || Example 
+| Iles champignons || [[<img width="800" height="465" alt="image" src="https://github.com/user-attachments/assets/e39b82f7-c5a8-4ddd-95fd-c4970a7b0322" />]]
 |-
-| Example || Example 
+| Savane || [[img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/4a497846-352b-478d-8ee3-6263eca0d10e" />]]
 |-
-| Example || Example 
+| Taïga || [[<img width="1080" height="628" alt="image" src="https://github.com/user-attachments/assets/8709991b-7565-42db-b8f2-8fe856f49295" /> ]]
+|-
+| Cerisiers || [[<img width="1080" height="608" alt="image" src="https://github.com/user-attachments/assets/9bbe737a-d3de-4b4a-abea-e9db79e07f11" /> ]]
+|-
+| Le Nether || [[<img width="1024" height="596" alt="image" src="https://github.com/user-attachments/assets/68dde054-cd73-411e-9b15-1e563354d23a" />]]
+|-
+| l'End || [[<img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/d4d40a3c-9047-4197-8813-df4269a49df6" />]] 
 
 
 
