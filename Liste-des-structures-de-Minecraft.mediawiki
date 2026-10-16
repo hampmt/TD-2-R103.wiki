@@ -1,3 +1,3 @@
 == Ancienne cité ==
-
+Ancienne cité – [[Les différents mondes et biomes|Générée dans les abîmes]] – Immense réseau souterrain de couloirs en ardoise renforcée, abritant une structure centrale évoquant un portail et infestée de blocs de sculk. C’est le territoire du Warden.
 <img width="1000" height="563" alt="image" src="https://github.com/user-attachments/assets/cd0ce107-5fe3-4e62-8bac-1add3233c2f8" />
