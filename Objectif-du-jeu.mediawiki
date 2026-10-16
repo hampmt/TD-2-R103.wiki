@@ -21,7 +21,7 @@ Le but ultime du jeu est d'activer un portail pour atteindre la dimension de '''
 * Le joueur doit y affronter et vaincre le '''[[Ender Dragon]]''', le boss final du jeu.
 * Une fois le dragon vaincu, le générique de fin (connu sous le nom de ''Poème de l'Ender'') s'affiche, marquant la '''victoire officielle''' du joueur.
 
-<img width="100" height="608" alt="image" src="https://github.com/user-attachments/assets/b939db06-1974-4064-b0df-5592fae1d928" />
+<img width="100" height="300" alt="image" src="https://github.com/user-attachments/assets/b939db06-1974-4064-b0df-5592fae1d928" />
 
 
 
