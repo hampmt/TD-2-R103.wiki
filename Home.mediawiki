@@ -3,8 +3,8 @@
 Bienvenue sur le wiki du TD-2 de la R1.03
 Nous allons vous présenter le jeu minecraft et son univers. 
 
-Le jeu vidéo '''Minecraft''' est un jeu publié en 2011 de type aventure « bac à sable » cubique développé par le Suédois Markus Persson, alias Notch, puis par la société [https://fr.wikipedia.org/wiki/Mojang_Studios Mojang Studios]. Pour supporté le jeu sur tous les ordinateurs Mojang a utilisé le [https://fr.wikipedia.org/wiki/Java_(technique) Java] qui est un langage de programmation
-
+'''Minecraft''' est un jeu vidéo de type « bac à sable » (sandbox) et de survie mondialement connu, créé à l'origine par Markus Persson (Notch) puis développé et édité par le studio [https://fr.wikipedia.org/wiki/Mojang_Studios Mojang Studios].
+Dans un univers entièrement composé de blocs en trois dimensions, le jeu offre aux joueurs une liberté quasi totale. Sans objectif final imposé, vous êtes libre d'explorer un monde infini généré de manière procédurale, de collecter des ressources, de fabriquer des outils et de construire tout ce que votre imagination permet. Que ce soit en mode Survie face aux créatures de la nuit ou en mode Créatif avec des ressources illimitées, le jeu s'adapte à tous les styles de jeu.
 
 [[
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/d59c4f65-58fb-4e7d-8479-b3f709b2ed5c" />]]
