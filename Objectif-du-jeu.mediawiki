@@ -9,7 +9,6 @@ Au départ, le joueur est parachuté dans un monde généré de manière [[proc�
 * [[Fichier:Minecraft Survival Mode.png|thumb|left|250px|Le joueur doit gérer sa barre de vie et de nourriture en mode Survie.]]
 * <u>Règle d'or :</u> Ne jamais creuser directement sous ses pieds pour éviter de tomber dans la lave !
 
-<div style="clear: both;"></div>
 
 === 2. La conquête des dimensions ===
 Une fois équipé d'une armure en diamant ou en [[Néthérite (Minecraft)|Néthérite]], le joueur doit s'aventurer hors du monde ordinaire (le ''Overworld'') :
