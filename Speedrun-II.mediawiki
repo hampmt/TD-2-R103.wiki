@@ -1,4 +1,4 @@
-==<h2>La version Compétitive du Speedrun Minecraft </h1>==
+==<h1>La version Compétitive du Speedrun Minecraft </h1>==
 
 ==MCSR RANKED==
 
@@ -6,3 +6,7 @@
 
 
 MCSR RANKED est une version de speedrun minecraft ou les "seeds" (les codes pour chaque monde minecraft, il en existe beaucoup !) sont filtrés pour avoir des mondes optimaux pour le speedrun, le format de cette version est un 1v1 competitif qui existe aussi surtout en classé (ranked en français)
+
+== La Standardisation de MCSR RANKED ==
+
+Quand par exemple deux joueurs se font face, toute notion de chance est réduite a zero c'est a dire le drop rate des mobs comme les blazes, ce qui donne un avantage considérable 
