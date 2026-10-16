@@ -7,4 +7,42 @@ Chaque biome possède ses propres caractéristiques écologiques et climatiques 
 * '''Une faune et une flore spécifiques :''' Les couleurs de la végétation (herbe, feuilles) s'adaptent automatiquement au climat. De plus, certaines créatures (comme les ocelots dans la jungle ou les ours polaires dans les zones enneigées) n'apparaissent que dans leur environnement d'origine.
 * '''Des structures générées :''' Les villages, les temples antiques ou les pyramides dépendent directement du terrain pour s'implanter.
 
+
 Pour vous aider à planifier votre exploration, vos récoltes de matériaux ou la construction de vos bases, voici le répertoire des écosystèmes majeurs que vous rencontrerez au cours de votre aventure.
+
+
+{| class="wikitable" style="margin:auto"
+|+ Biomes
+|-
+! Noms !! image !! 
+|-
+| Plaines || <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets e3976cbc-dea4-4f84-82f1-676bbdd53cd8" />
+|-
+| Example || Example 
+|-
+| Example || Example
+|-
+| Example || Example 
+|-
+| Example || Example 
+|-
+| Example || Example
+|-
+| Example || Example 
+|-
+| Example || Example 
+|-
+| Example || Example 
+
+
+
+
+
+
+
+
+
+
+
+
+|}
