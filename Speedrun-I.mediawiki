@@ -7,13 +7,13 @@ Pour speedrun le jeu il faut souvent "reset" (c'est a dire recréer des mondes) 
 un monde avec un village, desert temple, shipwreck, buried treasure ou ruined portal, il faut une source de lave ,le point commun de ces structures c'est qu'elle contiennent le fer nécessaire pour entrer dans le Nether, 3 ingots de fer pour une pioche en fer (capable de miner les block d'or), 3 autres pour un seau d'eau permettant d'entrer dans le Nether avec une piscine de lave, la dernier ingot est utilisé pour un briquet qui permet d'allumer le portail du Nether
 <p>
 
-[[ Image : <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/73ae8a65-305d-47cd-89c6-6720eebb15a3" /> ]]
+[[ Image : <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/73ae8a65-305d-47cd-89c6-6720eebb15a3" /> ]]
 
-[[ Image : <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/fbfb4716-7a0b-4beb-89b0-23bc7dcd737b" /> ]]
+[[ Image : <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/fbfb4716-7a0b-4beb-89b0-23bc7dcd737b" /> ]]
 
-[[ Image : <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/a44923ef-81a6-4b7a-886a-170e4acc99fb" /> ]]
+[[ Image : <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/a44923ef-81a6-4b7a-886a-170e4acc99fb" /> ]]
 
-[[ Image : <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/108b17e5-d182-42cc-8f8a-686ba8187f5b" /> ]]
+[[ Image : <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/108b17e5-d182-42cc-8f8a-686ba8187f5b" /> ]]
 
 </p>
 == Dans le NETHER: ==
