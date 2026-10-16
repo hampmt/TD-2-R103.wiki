@@ -10,10 +10,10 @@ Chaque biome possède ses propres caractéristiques écologiques et climatiques 
 
 Pour vous aider à planifier votre exploration, vos récoltes de matériaux ou la construction de vos bases, voici le répertoire des écosystèmes majeurs que vous rencontrerez au cours de votre aventure.
 
-
+<br/>
 
 {| class="wikitable" style="margin:auto"
-|+ ''Biomes''
+|+ '''Biomes'''
 |-
 ! Noms !! image
 |-
