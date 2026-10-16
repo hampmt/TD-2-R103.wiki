@@ -1,6 +1,6 @@
 **INTRODUCTION** : 
 
-Le jeu vidéo minecraft est un jeu publié en 2011 de type aventure « bac à sable » développé par le Suédois Markus Persson, alias Notch, puis par la société Mojang Studios. 
+Le jeu vidéo minecraft est un jeu publié en 2011 de type aventure « bac à sable » cubique développé par le Suédois Markus Persson, alias Notch, puis par la société Mojang Studios. Pour supporté le jeu sur tous les ordinateurs Mojang a utilisé le Java qui est un langage de programmation [[w:https://fr.wikipedia.org/wiki/Java_(technique)]]
 [[
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/d59c4f65-58fb-4e7d-8479-b3f709b2ed5c" />]]
 
