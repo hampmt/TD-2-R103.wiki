@@ -6,39 +6,38 @@ Pour speedrun le jeu il faut souvent "reset" (c'est a dire recréer des mondes) 
 
 un monde avec un village, desert temple, shipwreck, buried treasure ou ruined portal, il faut une source de lave ,le point commun de ces structures c'est qu'elle contiennent le fer nécessaire pour entrer dans le Nether, 3 ingots de fer pour une pioche en fer (capable de miner les block d'or), 3 autres pour un seau d'eau permettant d'entrer dans le Nether avec une piscine de lave, la dernier ingot est utilisé pour un briquet qui permet d'allumer le portail du Nether
 
-[[ Image : <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/73ae8a65-305d-47cd-89c6-6720eebb15a3" /> ]]
+[[ Image : <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/73ae8a65-305d-47cd-89c6-6720eebb15a3" /> ]]
 
-[[ Image : <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/fbfb4716-7a0b-4beb-89b0-23bc7dcd737b" /> ]]
+[[ Image : <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/fbfb4716-7a0b-4beb-89b0-23bc7dcd737b" /> ]]
 
-[[ Image : <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/a44923ef-81a6-4b7a-886a-170e4acc99fb" /> ]]
+[[ Image : <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/a44923ef-81a6-4b7a-886a-170e4acc99fb" /> ]]
 
-[[ Image : <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/108b17e5-d182-42cc-8f8a-686ba8187f5b" /> ]]
+[[ Image : <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/108b17e5-d182-42cc-8f8a-686ba8187f5b" /> ]]
 
 
 == Dans le NETHER: ==
 
 il suffit d'un bastion et d'une forteresse relativement proche entre eux, il est recommandé d'aller au bastion en premier pour obtenir des potions de resistance aux flammes, ce qui aide pour combattre les blaze, dans le bastion, il faut recuperer l'or accéssible selon le type de bastion et obtenir assez de ender pearls, ficelle de lain (pour fabriquer des lits pour le combat contre le dragon) grace aux trades avec les piglins, 
-<img width="1790" height="2055" alt="image" src="https://github.com/user-attachments/assets/09fedd4f-6ec1-41ba-a05b-14b9b28682cf" />
+
+[[ Image : <img width="350" height="402" alt="image" src="https://github.com/user-attachments/assets/09fedd4f-6ec1-41ba-a05b-14b9b28682cf" /> ]]
 
 Ensuite après avoir obtenu les materiaux necessaires il faut aller dans la forteresse et tuer des blazes jusqu'a avoir 6-7 blaze rods. 
-<img width="475" height="599" alt="image" src="https://github.com/user-attachments/assets/8843269e-4fc9-4d00-b204-c1d0e662c85a" />
 
+[[ Image : <img width="300" height="379" alt="image" src="https://github.com/user-attachments/assets/8843269e-4fc9-4d00-b204-c1d0e662c85a" /> ]]
 
 
 Retour dans l'OVERWORLD: 
 
 revenir dans le Overworld pour trouver le Stronghold, ou se situe le portail de l'End, puis il faut combiner les pearls et les blazes rods obtenus afin d'avoir des Ender Eyes qui peuvent ouvrir le portail
 
-<img width="1280" height="988" alt="image" src="https://github.com/user-attachments/assets/ff71a8d2-bfea-474f-8a2f-535811bbcbb1" />
-
+[[ Image : <img width="400" height="309" alt="image" src="https://github.com/user-attachments/assets/ff71a8d2-bfea-474f-8a2f-535811bbcbb1" /> ]]
 
 
 Dans l'END: 
 
 après être entré dans l'End on met deux pièces d'obsidiennes (obtenus lors des echanges avec les Piglins) dans le haut de la fontaine au milieu afin de pouvoir mettre les lits quand le dragon "perches" qui veut dire quand le dragon descend vers la fontaine, les lits sont utilisés pour faire des degats au dragon, une fois le dragon tué, le speedrun est fini quand on entre dans la fontaine
 
-<img width="1024" height="1021" alt="image" src="https://github.com/user-attachments/assets/1bd8025e-1b51-491e-aa76-ddf3df3d79a9" />
-
+[[ Image : <img width="350" height="349" alt="image" src="https://github.com/user-attachments/assets/1bd8025e-1b51-491e-aa76-ddf3df3d79a9" /> ]]
 
 
 SOURCES: https://metafy.gg/guides/view/ultimate-minecraft-speedrun-guide-cIzfjeTmwOm/chapter-0-prologue-to-the-guide-DDBFxrFKVrF
