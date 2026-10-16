@@ -5,3 +5,52 @@ Un '''mod''' (abréviation de ''modification'') est une extension créée par la
 
 Les mods sont un bon moyen de retrouver de l’intérêt pour le jeu : même si Mojang publie régulièrement des mises à jour, certains joueurs trouvent le rythme trop lent et se tournent vers les milliers de mods existants. Une alternative plus simple à mettre en place existe : les ''datapacks''.
 
+=== Les chargeurs de mods ===
+Pour fonctionner, la plupart des mods ont besoin d’un chargeur (''modloader'') :
+; Forge
+: Le chargeur historique, très répandu.
+; NeoForge
+: Un fork de Forge.
+; Fabric
+: Un chargeur léger.
+
+=== Installer un mod ===
+# Choisir un mod compatible avec sa version de Minecraft.
+# Installer le chargeur de mods demandé par le mod (Forge, NeoForge ou Fabric).
+# Placer le fichier du mod (<code>.jar</code>) dans le dossier <code>mods</code> du jeu.
+# Lancer Minecraft avec le profil du chargeur.
+
+Étapes générales : consulter la page de chaque mod pour les détails.
+
+<!-- Un vrai truc d'informaticien installer des mods -->
+
+== Mods principaux ==
+* Create - 1.14.4 → 1.21.1 – L’un des mods les plus populaires du site, centré sur les mécanismes, les machines et l’automatisation.
+<img width="440" alt="<Create>" src="https://minecraft.fr/wp-content/uploads/2021/12/create-mod-minecraft-440x264.jpg" />
+* Cobblemon - 1.21.1 – Mod Pokémon : ajoute les Pokémon à Minecraft.
+<img width="440" alt="<Cobblemon>" src="https://minecraft.fr/wp-content/uploads/2025/02/cobblemon-mod-pokemon-minecraft-440x264.jpg" />
+* MineColonies - 1.10.2 → 1.21.1 – Permet de créer et de gérer sa propre ville.
+<img width="440" alt="<MineColonies>" src="https://minecraft.fr/wp-content/uploads/2024/10/minecolonies-mod-minecraft-440x264.jpg" />
+* From The Fog - 1.19.4 → 26.3 – Mod d’horreur sur les traces de Herobrine.
+<img width="440" alt="<From The Fog>" src="https://minecraft.fr/wp-content/uploads/2024/06/from-the-fog-mod-minecraft-440x264.jpg" />
+* Dungeons and Taverns - 1.19.4 → 26.3 – Mod/datapack qui ajoute des structures naturelles au monde.
+<img width="440" alt="<Dungeons and Taverns>" src="https://minecraft.fr/wp-content/uploads/2024/05/dungeons-and-taverns-mod-datapack-minecraft-440x264.jpg" />
+* Distant Horizons - 1.16.5 → 26.3 – Mod visuel qui améliore l’affichage des terrains lointains.
+<img width="440" alt="<Distant Horizons>" src="https://minecraft.fr/wp-content/uploads/2023/08/distant-horizons-mod-minecraft-440x264.jpg" />
+* Simple Voice Chat - 1.15.2 → 1.21.11 / 26.3 – Ajoute le chat vocal en jeu.
+<img width="440" alt="<Simple Voice Chat>" src="https://minecraft.fr/wp-content/uploads/2022/01/simple-voice-chat-mod-minecraft-440x264.jpg" />
+* World Edit - 1.7.10 → 26.3 – Outil d’édition rapide du monde, très utilisé pour la construction.
+<img width="440" alt="<World Edit>" src="https://minecraft.fr/wp-content/uploads/2011/09/world-edit-440x264.jpg" />
+
+== Types de mods ==
+* Génération de mondes
+* Cheats
+* Véhicules
+* Mobs
+* Modpacks (ensembles de mods prêts à jouer)
+
+== Versions de Minecraft ==
+Des mods existent pour pratiquement toutes les versions du jeu, de la '''1.7''' jusqu’à la '''26''' (version la plus récente sur le site : 26.3).
+
+----
+<code> source https://minecraft.fr/categorie/mods/ </code>
