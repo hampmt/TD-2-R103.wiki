@@ -24,5 +24,5 @@
 * Cité de l’End - Générée dans les terres moyennes ou les hautes terres de l’End – Ensemble de tours interconnectées en blocs de purpur et 
 briques de l’End, habitées par des shulkers. Certaines cités peuvent inclure un navire de l’End contenant des élytres.
 <img width="1024" height="894" alt="Cité de l’End" src="https://github.com/user-attachments/assets/bd2de636-5a61-4f22-b990-d872d00e2f79" />
-
-<code> style="color: green" source : https://minecraft.fr/structures/</code>
+<br>
+<code> source : https://minecraft.fr/structures/</code>
