@@ -17,5 +17,5 @@ SOMMAIRE :
 * 2. [[]]
 * 3. [[Objectif du jeu]]
 * 4. [[Les différents mondes/biomes]]
-* 5. [[ ]]
-* 6. [[]]
+* 5. [[Speedrun I]]
+* 6. [[Speedrun II]]
