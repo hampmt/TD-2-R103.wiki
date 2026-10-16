@@ -14,9 +14,9 @@ Pour vous aider à planifier votre exploration, vos récoltes de matériaux ou l
 {| class="wikitable" style="margin:auto"
 |+ Biomes
 |-
-! Noms !! image !! 
+! Noms !! image
 |-
-| Plaines || <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets e3976cbc-dea4-4f84-82f1-676bbdd53cd8" />
+| Plaines || <img width="200" height="1000" alt="image" src="https://github.com/user-attachments/assets e3976cbc-dea4-4f84-82f1-676bbdd53cd8" />
 |-
 | Example || Example 
 |-
