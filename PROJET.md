@@ -1,4 +1,4 @@
-# # Projet NSI : Site Web pour Station Météo
+# Projet NSI : Site Web pour Station Météo
 
 ## 1. Présentation du Projet
 Dans le cadre de la spécialité Numérique et Sciences Informatiques (NSI) de Première, ce projet consiste à concevoir et développer un site internet pour une station météo. L'objectif est d'utiliser les technologies du Web étudiées en classe pour afficher des données climatiques (température, humidité, vent) de manière claire, structurée et interactive pour l'utilisateur.
