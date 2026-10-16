@@ -11,6 +11,8 @@ un monde avec un '''village, desert temple, shipwreck, buried treasure ou ruined
 
 [[ Ruined Portal : <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/fbfb4716-7a0b-4beb-89b0-23bc7dcd737b" /> ]]
 
+#:
+
 [[ Shipwreck : <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/a44923ef-81a6-4b7a-886a-170e4acc99fb" /> ]]
 
 [[ Desert Temple : <img width="130" height="100" alt="image" src="https://github.com/user-attachments/assets/108b17e5-d182-42cc-8f8a-686ba8187f5b" /> ]]
