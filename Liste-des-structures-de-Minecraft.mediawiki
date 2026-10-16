@@ -1,3 +1,3 @@
-== Ancienne cité ==
-Ancienne cité – [[Les différents mondes et biomes|Générée dans les abîmes]] – Immense réseau souterrain de couloirs en ardoise renforcée, abritant une structure centrale évoquant un portail et infestée de blocs de sculk. C’est le territoire du Warden.
-<img width="1000" height="563" alt="image" src="https://github.com/user-attachments/assets/cd0ce107-5fe3-4e62-8bac-1add3233c2f8" />
+== Structures principales ==
+* Fort - Généré dans l’ensemble des biomes du monde normal – Structure en pierre taillée composée de nombreuses salles, dont une contenant un portail de l’End inactif. Générée en quantité limitée par monde.
+<img width="1200" height="926" alt="<Fort>" src="https://github.com/user-attachments/assets/b2b8ebc9-065c-4ec7-aba3-1db60ef7891e" />
