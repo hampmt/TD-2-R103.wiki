@@ -46,4 +46,4 @@ Pour vous aider à planifier votre exploration, vos récoltes de matériaux ou l
 
 '''SOURCES'''
 
-* lien image biomes minecraft -> [https://minecraft.fr/biomes-minecraft/]
+* [https://minecraft.fr/biomes-minecraft/]
